@@ -7,6 +7,7 @@ In today's life ,technology concerned with robots plays an important role in man
 |-----|-----------|--------|
 |1|Automatic step climbing bot|https://youtu.be/WK1zcbwtJ4I|
 |2|Step climbing bot based on rocker bogie mechanism |https://youtu.be/cV2kVrBAYmI|
+|3|Stair climbing bot |https://youtu.be/Q9ojvICjyXI|
 ## Automatic step climbing bot
 ### Components Required
 * Arduino microcontroller
