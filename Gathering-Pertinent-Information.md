@@ -8,6 +8,7 @@ In today's life ,technology concerned with robots plays an important role in man
 |1|Automatic step climbing bot|https://youtu.be/WK1zcbwtJ4I|
 |2|Step climbing bot based on rocker bogie mechanism |https://youtu.be/cV2kVrBAYmI|
 |3|Stair climbing bot |https://youtu.be/Q9ojvICjyXI|
+|4|Rock climbing bot|https://youtu.be/SM20P9CRvGs|
 ## Automatic step climbing bot
 ### Components Required
 * Arduino microcontroller
@@ -27,7 +28,8 @@ In today's life ,technology concerned with robots plays an important role in man
 |3|DC motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdChz2I_HasV-8H9E7xZEQlgYMbG0JYcEGm6Fj4ad0GfrodCWkNrChbe7NyjSNdmM8piY&usqp=CAU)|Dc motors are used in order to make the bot move with the help of DC motors fitted on wheels of 12V and current of 7.5A and 260rpm|
 |4| 12 volt adapter ![](https://www.gmelectronic.com/data/product/1024_1024/pctdetail.751-815.1.jpg)| Adapters are used as power input. They deliver and regulate power supply  to the bot.
 |5|Battery![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpcm_pwbCCaOO0ZPruDisVYD-Xn0-3cKubfA&usqp=CAU)|The battery are used to give required voltage to motor . The battery availability in the market is 3.7V|
-|6|Jumper wires![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcd2Y0We8ZrZiEQMNrYWgAoG30z1ygfDK_XA&usqp=CAU)|Jumper wires are used to connect two points in a circuit like connections between arduino and breadboard|
+|6|Jumper wires![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcd2Y0We8ZrZiEQMNrYWgAoG30z1ygfDK_XA&usqp=CAU)|Jumper wires are used to connect two points in a circuit like connections between aurdino and breadboard|
+|7|Breadboard![](https://th.bing.com/th/id/OIP.PAzYFR_e1B0nB6Cg2fiukAHaHa?w=190&h=190&c=7&r=0&o=5&dpr=1.25&pid=1.7)|Breadboard is used to easily connect electrical components and wires together.|
 
 
 
