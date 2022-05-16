@@ -6,6 +6,7 @@ In today's life ,technology concerned with robots plays an important role in man
 |SL.NO|OBSERVATION|RESOURCE|
 |-----|-----------|--------|
 |1|Automatic step climbing bot|https://youtu.be/WK1zcbwtJ4I|
+|2|Step climbing bot|https://youtu.be/cV2kVrBAYmI|
 ## Automatic step climbing bot
 ### Components Reqired
 * Arduino microcontroller
