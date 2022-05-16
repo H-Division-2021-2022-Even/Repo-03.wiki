@@ -23,7 +23,7 @@ In today's life ,technology concerned with robots plays an important role in man
 |2|Wheel|Wheel is one of the main part of the bot which provide smooth movement to the bot . Here we use BOT wheels for better grip of 7cm of diameter|
 |3|DC motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdChz2I_HasV-8H9E7xZEQlgYMbG0JYcEGm6Fj4ad0GfrodCWkNrChbe7NyjSNdmM8piY&usqp=CAU)|Dc motors are used in order to make the bot move with the help of DC motors fitted on wheels of 12V and current of 7.5A and 260rpm|
 |4|Battery![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpcm_pwbCCaOO0ZPruDisVYD-Xn0-3cKubfA&usqp=CAU)|The battery are used to give required voltage to motor . The battery availability in the market is 3.7V|
-|5|Jumper wires|Jumper wires are used to connect two points in a circuit like connections between aurdino and breadboard|
+|5|Jumper wires![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcd2Y0We8ZrZiEQMNrYWgAoG30z1ygfDK_XA&usqp=CAU)|Jumper wires are used to connect two points in a circuit like connections between aurdino and breadboard|
 
 
 
