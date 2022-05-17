@@ -6,3 +6,6 @@
 |4|Load the things on the top of the bot|To step down|
 |5|-|on/off indication|
 |6|-|To lift the objects|
+
+
+
