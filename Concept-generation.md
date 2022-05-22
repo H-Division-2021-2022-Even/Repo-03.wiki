@@ -1,3 +1,5 @@
+
+
 |SL.NO|Functions from User Perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
 |1|To place the bot at particular location|To climb steps|
